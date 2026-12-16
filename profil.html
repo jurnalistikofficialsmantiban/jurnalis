@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil | JURNALISTIK SMAN 3 Banjar</title>
+  <meta name="description" content="Profil organisasi JURNALISTIK SMAN 3 Banjar: identitas redaksi, visi dan misi, alur kerja liputan, serta peran lengkap enam divisi.">
+
+  <link rel="icon" type="image/png" href="assets/logo/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      try {
+        var raw = sessionStorage.getItem("jurnalistik_shutter");
+        if (!raw) return;
+        var data = JSON.parse(raw);
+        if (Date.now() - data.ts < 5000) {
+          document.documentElement.classList.add("is-page-entering");
+        } else {
+          sessionStorage.removeItem("jurnalistik_shutter");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+
+      <a href="index.html" class="brand" aria-label="JURNALISTIK Beranda">
+        <img src="assets/logo/logo.png" alt="" class="brand-logo" width="32" height="32">
+        <span class="brand-name">JURNALISTIK</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="profil.html" class="nav-link is-active">Profil</a></li>
+          <li><a href="dokumentasi.html" class="nav-link">Dokumentasi</a></li>
+          <li><a href="anggota.html" class="nav-link">Anggota</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <i class="ph ph-list" aria-hidden="true"></i>
+      </button>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- 1. HERO PROFIL & MASTHEAD REDAKSI -->
+    <section class="page-intro profil-hero" aria-labelledby="about-title">
+      <div class="container">
+        <div class="profil-hero-grid">
+
+          <div class="profil-hero-copy">
+            <p class="hero-eyebrow" data-reveal>Profil Redaksi // SMAN 3 Banjar</p>
+            <h1 id="about-title" class="profil-hero-title" data-reveal>
+              Mengabadikan cerita sekolah lewat fakta, visual, dan karya.
+            </h1>
+            <p class="profil-hero-text" data-reveal data-reveal-delay="1">
+              JURNALISTIK adalah organisasi pers dan media siswa di SMA Negeri 3 Banjar.
+              Kami mendokumentasikan kegiatan sekolah, mengolah informasi secara akurat,
+              serta mengemasnya menjadi arsip foto, video, desain grafis, dan artikel
+              yang bisa diakses kembali oleh seluruh warga sekolah.
+            </p>
+            <div class="profil-hero-actions" data-reveal data-reveal-delay="2">
+              <a href="dokumentasi.html" class="btn btn-primary">
+                Lihat Dokumentasi
+                <i class="ph ph-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a href="anggota.html" class="btn btn-ghost">
+                Kenali Anggota
+                <i class="ph ph-users-three" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <aside class="profil-dossier" aria-label="Ringkasan identitas redaksi" data-reveal data-reveal-delay="1">
+            <div class="profil-dossier-head">
+              <span class="profil-mono-tag">MASTHEAD // 2026/2027</span>
+              <span class="profil-status-pill">
+                <span class="profil-status-dot" aria-hidden="true"></span>
+                AKTIF
+              </span>
+            </div>
+
+            <dl class="profil-dossier-list">
+              <div class="profil-dossier-row">
+                <dt>Semboyan</dt>
+                <dd class="profil-dossier-motto">FROM FACT TO IMPACT</dd>
+              </div>
+              <div class="profil-dossier-row">
+                <dt>Instansi</dt>
+                <dd>SMA Negeri 3 Banjar</dd>
+              </div>
+              <div class="profil-dossier-row">
+                <dt>Struktur Kerja</dt>
+                <dd>06 Divisi Produksi</dd>
+              </div>
+              <div class="profil-dossier-row">
+                <dt>Medium Karya</dt>
+                <dd>Foto, Video, Desain, Artikel</dd>
+              </div>
+              <div class="profil-dossier-row">
+                <dt>Publikasi</dt>
+                <dd>
+                  <a
+                    href="https://www.instagram.com/jurnalis.smantiga/"
+                    class="profil-inline-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    @jurnalis.smantiga
+                    <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+                  </a>
+                </dd>
+              </div>
+            </dl>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. VISI, MISI & PRINSIP REDAKSI -->
+    <section class="profil-band profil-band--soft" aria-labelledby="pillars-title">
+      <div class="container">
+        <div class="section-heading profil-section-heading" data-reveal>
+          <div>
+            <p class="profil-section-kicker">01 // ARAH GERAK</p>
+            <h2 id="pillars-title">Visi, Misi, dan Prinsip Kerja</h2>
+          </div>
+          <p class="profil-heading-note">
+            Landasan yang menjaga setiap liputan tetap faktual, rapi, dan bermanfaat bagi lingkungan sekolah.
+          </p>
+        </div>
+
+        <div class="profil-vm-grid">
+          <article class="profil-visi-card">
+            <span class="profil-visi-tag">VISI ORGANISASI</span>
+            <h3 class="profil-visi-statement">
+              Menjadi ruang media pelajar yang tepercaya, kreatif, dan konsisten
+              dalam merekam jejak sejarah serta dinamika positif SMA Negeri 3 Banjar.
+            </h3>
+            <p class="profil-visi-sub">
+              Setiap dokumentasi bukan sekadar unggahan sesaat, melainkan arsip kolektif
+              yang dapat dibaca dan dikenang lintas angkatan.
+            </p>
+            <div class="profil-visi-foot">
+              <span>FROM FACT TO IMPACT</span>
+              <span>SMANTIGA PRESS</span>
+            </div>
+          </article>
+
+          <div class="profil-misi-card">
+            <span class="profil-mono-tag">MISI REDAKSI</span>
+            <ol class="profil-misi-list">
+              <li class="profil-misi-item">
+                <span class="profil-misi-num" aria-hidden="true">01</span>
+                <div>
+                  <h3>Menyampaikan Informasi yang Akurat</h3>
+                  <p>
+                    Mengolah berita kegiatan, pengumuman, dan prestasi sekolah berdasarkan
+                    fakta lapangan serta konfirmasi yang jelas.
+                  </p>
+                </div>
+              </li>
+              <li class="profil-misi-item">
+                <span class="profil-misi-num" aria-hidden="true">02</span>
+                <div>
+                  <h3>Menjaga Kualitas Visual dan Cerita</h3>
+                  <p>
+                    Menggabungkan fotografi, videografi, desain grafis, dan penulisan
+                    dalam satu standar tampilan editorial yang terarah.
+                  </p>
+                </div>
+              </li>
+              <li class="profil-misi-item">
+                <span class="profil-misi-num" aria-hidden="true">03</span>
+                <div>
+                  <h3>Menumbuhkan Minat dan Bakat Media Siswa</h3>
+                  <p>
+                    Menjadi ruang belajar nyata bagi siswa kelas X dan XI untuk mengasah
+                    kepekaan visual, keterampilan teknis, dan kerja tim.
+                  </p>
+                </div>
+              </li>
+              <li class="profil-misi-item">
+                <span class="profil-misi-num" aria-hidden="true">04</span>
+                <div>
+                  <h3>Membangun Arsip Digital Sekolah</h3>
+                  <p>
+                    Menyusun dokumentasi resolusi penuh secara tertata agar mudah dicari
+                    kembali oleh siswa, guru, maupun panitia kegiatan.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="profil-values-grid" aria-label="Prinsip kerja redaksi">
+          <article class="profil-value-item">
+            <div class="profil-value-icon" aria-hidden="true">
+              <i class="ph ph-check-circle"></i>
+            </div>
+            <h3>Berbasis Fakta</h3>
+            <p>
+              Tanggal, nama kegiatan, dan informasi utama selalu dicek ulang sebelum
+              ditulis atau ditayangkan ke publik sekolah.
+            </p>
+          </article>
+
+          <article class="profil-value-item">
+            <div class="profil-value-icon" aria-hidden="true">
+              <i class="ph ph-aperture"></i>
+            </div>
+            <h3>Visual Terukur</h3>
+            <p>
+              Pemilihan sudut bidik, ritme penyuntingan, dan tata letak grafis dirancang
+              agar pesan mudah dipahami dalam sekali lihat.
+            </p>
+          </article>
+
+          <article class="profil-value-item">
+            <div class="profil-value-icon" aria-hidden="true">
+              <i class="ph ph-arrows-merge"></i>
+            </div>
+            <h3>Lintas Divisi</h3>
+            <p>
+              Tidak ada divisi yang berjalan sendiri. Ide, liputan, olahan, dan tulisan
+              saling menguatkan dalam satu alur produksi.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ALUR PRODUKSI / DAPUR REDAKSI -->
+    <section class="profil-band" aria-labelledby="workflow-title">
+      <div class="container">
+        <div class="section-heading profil-section-heading" data-reveal>
+          <div>
+            <p class="profil-section-kicker">02 // DAPUR REDAKSI</p>
+            <h2 id="workflow-title">Alur Kerja dari Agenda hingga Tayang</h2>
+          </div>
+          <p class="profil-heading-note">
+            Empat tahap utama yang berjalan di balik setiap dokumentasi kegiatan SMAN 3 Banjar.
+          </p>
+        </div>
+
+        <ol class="profil-workflow-grid">
+          <li class="profil-step-card">
+            <div class="profil-step-top">
+              <span class="profil-step-code">TAHAP 01</span>
+              <i class="ph ph-compass" aria-hidden="true"></i>
+            </div>
+            <h3>Riset &amp; Konsep</h3>
+            <p>
+              Memetakan jadwal kegiatan sekolah, menentukan sudut cerita utama, menyusun
+              daftar bidikan penting, serta menyiapkan poin wawancara.
+            </p>
+            <span class="profil-step-roles">Kreatif &middot; Artikel</span>
+          </li>
+
+          <li class="profil-step-card">
+            <div class="profil-step-top">
+              <span class="profil-step-code">TAHAP 02</span>
+              <i class="ph ph-camera" aria-hidden="true"></i>
+            </div>
+            <h3>Liputan Lapangan</h3>
+            <p>
+              Turun langsung ke lokasi acara untuk merekam momen inti, ekspresi peserta,
+              suasana kegiatan, dan kutipan narasumber secara langsung.
+            </p>
+            <span class="profil-step-roles">Fotografi &middot; Videografi</span>
+          </li>
+
+          <li class="profil-step-card">
+            <div class="profil-step-top">
+              <span class="profil-step-code">TAHAP 03</span>
+              <i class="ph ph-sliders-horizontal" aria-hidden="true"></i>
+            </div>
+            <h3>Pascaproduksi</h3>
+            <p>
+              Menyeleksi foto terbaik, merangkai potongan video beserta tata warna,
+              merancang grafis pendukung, dan menyusun naskah tulisan yang rapi.
+            </p>
+            <span class="profil-step-roles">Editing &middot; Desain Grafis &middot; Artikel</span>
+          </li>
+
+          <li class="profil-step-card">
+            <div class="profil-step-top">
+              <span class="profil-step-code">TAHAP 04</span>
+              <i class="ph ph-paper-plane-tilt" aria-hidden="true"></i>
+            </div>
+            <h3>Publikasi &amp; Arsip</h3>
+            <p>
+              Menayangkan konten ke media sosial resmi organisasi sekaligus menata
+              dokumentasi resolusi penuh di Google Drive dan etalase web ini.
+            </p>
+            <span class="profil-step-roles">Redaksi &middot; Media</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. ENAM DIVISI JURNALISTIK (PENJELASAN 1 PARAGRAF PER DIVISI) -->
+    <section class="profil-band profil-band--soft" id="divisi" aria-labelledby="divisions-title">
+      <div class="container">
+        <div class="section-heading profil-section-heading" data-reveal>
+          <div>
+            <p class="profil-section-kicker">03 // ENAM DIVISI</p>
+            <h2 id="divisions-title">Peran Enam Divisi JURNALISTIK</h2>
+          </div>
+          <a href="anggota.html" class="link-arrow">
+            Lihat seluruh anggota
+            <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="profil-division-grid">
+
+          <article class="profil-division-card">
+            <div class="profil-division-top">
+              <div class="profil-division-icon" aria-hidden="true">
+                <i class="ph ph-palette"></i>
+              </div>
+              <span class="profil-division-index">DIVISI // 01</span>
+            </div>
+            <h3 class="profil-division-name">Kreatif</h3>
+            <p class="profil-division-desc">
+              Divisi Kreatif bertugas merancang ide, tema kampanye, dan konsep penceritaan
+              sebelum tim turun meliput sebuah kegiatan. Mereka memikirkan sudut pandang
+              apa yang paling menarik bagi warga sekolah agar setiap konten tidak terasa
+              monoton dan tetap relevan dengan suasana pelajar SMAN 3 Banjar. Selain
+              menyiapkan acuan konsep dan alur konten, divisi ini juga membantu menjaga
+              keselarasan gagasan antar divisi dari tahap perencanaan hingga karya siap rilis.
+            </p>
+            <div class="profil-division-foot">
+              <ul class="profil-division-tags" aria-label="Fokus karya Divisi Kreatif">
+                <li>Konsep Konten</li>
+                <li>Brief Liputan</li>
+                <li>Arah Tema</li>
+              </ul>
+              <a href="anggota.html?divisi=kreatif" class="profil-division-link">
+                Anggota Kreatif
+                <i class="ph ph-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="profil-division-card">
+            <div class="profil-division-top">
+              <div class="profil-division-icon" aria-hidden="true">
+                <i class="ph ph-paint-brush"></i>
+              </div>
+              <span class="profil-division-index">DIVISI // 02</span>
+            </div>
+            <h3 class="profil-division-name">Desain Grafis</h3>
+            <p class="profil-division-desc">
+              Divisi Desain Grafis menerjemahkan informasi, jadwal acara, dan gagasan
+              redaksi menjadi tampilan visual yang rapi dan komunikatif. Mulai dari poster
+              kegiatan, tata letak feed Instagram, pengumuman sekolah, hingga identitas
+              visual organisasi dirancang dengan perpaduan tipografi, warna, dan hierarki
+              yang jelas. Kehadiran divisi ini memastikan setiap informasi yang dibagikan
+              JURNALISTIK mudah dibaca sekilas sekaligus memiliki ciri visual yang konsisten.
+            </p>
+            <div class="profil-division-foot">
+              <ul class="profil-division-tags" aria-label="Fokus karya Divisi Desain Grafis">
+                <li>Poster &amp; Feed</li>
+                <li>Identitas Visual</li>
+                <li>Tipografi</li>
+              </ul>
+              <a href="anggota.html?divisi=desain-grafis" class="profil-division-link">
+                Anggota Desain Grafis
+                <i class="ph ph-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="profil-division-card">
+            <div class="profil-division-top">
+              <div class="profil-division-icon" aria-hidden="true">
+                <i class="ph ph-film-slate"></i>
+              </div>
+              <span class="profil-division-index">DIVISI // 03</span>
+            </div>
+            <h3 class="profil-division-name">Editing</h3>
+            <p class="profil-division-desc">
+              Divisi Editing mengolah bahan mentah foto dan rekaman video dari lapangan
+              menjadi sajian akhir yang bersih, padat, dan siap ditayangkan. Melalui
+              penyusunan alur adegan, penyesuaian ritme potongan, tata suara, teks grafis,
+              hingga koreksi warna, suasana sebuah acara dapat dihidupkan kembali secara
+              utuh. Tahap pascaproduksi inilah yang menjaga kualitas setiap dokumentasi
+              agar enak ditonton ulang maupun dibagikan melalui media digital sekolah.
+            </p>
+            <div class="profil-division-foot">
+              <ul class="profil-division-tags" aria-label="Fokus karya Divisi Editing">
+                <li>Video Recap</li>
+                <li>Color Grading</li>
+                <li>Audio &amp; Ritme</li>
+              </ul>
+              <a href="anggota.html?divisi=editing" class="profil-division-link">
+                Anggota Editing
+                <i class="ph ph-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="profil-division-card">
+            <div class="profil-division-top">
+              <div class="profil-division-icon" aria-hidden="true">
+                <i class="ph ph-camera"></i>
+              </div>
+              <span class="profil-division-index">DIVISI // 04</span>
+            </div>
+            <h3 class="profil-division-name">Fotografi</h3>
+            <p class="profil-division-desc">
+              Divisi Fotografi bertugas mengabadikan momen penting di lingkungan sekolah
+              lewat sudut pandang kamera yang peka terhadap ekspresi, detail, dan suasana.
+              Dari upacara bendera, lomba antarkelas, kegiatan sosialisasi, sampai momen
+              keseharian siswa, setiap peristiwa direkam dengan komposisi dan pencahayaan
+              yang terarah. Hasil bidikan divisi ini bukan hanya pelengkap berita, melainkan
+              arsip visual berharga yang menyimpan kenangan sekolah dari tahun ke tahun.
+            </p>
+            <div class="profil-division-foot">
+              <ul class="profil-division-tags" aria-label="Fokus karya Divisi Fotografi">
+                <li>Liputan Acara</li>
+                <li>Foto Editorial</li>
+                <li>Arsip Momen</li>
+              </ul>
+              <a href="anggota.html?divisi=fotografi" class="profil-division-link">
+                Anggota Fotografi
+                <i class="ph ph-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="profil-division-card">
+            <div class="profil-division-top">
+              <div class="profil-division-icon" aria-hidden="true">
+                <i class="ph ph-video-camera"></i>
+              </div>
+              <span class="profil-division-index">DIVISI // 05</span>
+            </div>
+            <h3 class="profil-division-name">Videografi</h3>
+            <p class="profil-division-desc">
+              Divisi Videografi merekam dinamika kegiatan sekolah dalam bentuk gambar
+              bergerak yang runtut dan mampu membangun cerita. Di lapangan, mereka mengatur
+              pergerakan kamera, variasi pengambilan gambar, serta kestabilan rekaman
+              wawancara agar keseluruhan jalannya acara tertangkap dengan baik. Stok gambar
+              yang solid dari divisi ini menjadi fondasi utama bagi produksi video recap,
+              dokumenter singkat, dan konten reels resmi JURNALISTIK.
+            </p>
+            <div class="profil-division-foot">
+              <ul class="profil-division-tags" aria-label="Fokus karya Divisi Videografi">
+                <li>Kamera Lapangan</li>
+                <li>Wawancara</li>
+                <li>Visual Bergerak</li>
+              </ul>
+              <a href="anggota.html?divisi=videografi" class="profil-division-link">
+                Anggota Videografi
+                <i class="ph ph-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="profil-division-card">
+            <div class="profil-division-top">
+              <div class="profil-division-icon" aria-hidden="true">
+                <i class="ph ph-newspaper"></i>
+              </div>
+              <span class="profil-division-index">DIVISI // 06</span>
+            </div>
+            <h3 class="profil-division-name">Artikel</h3>
+            <p class="profil-division-desc">
+              Divisi Artikel mengumpulkan fakta di lapangan, mencatat keterangan narasumber,
+              dan merangkainya menjadi berita kegiatan, laporan ringkas, serta caption yang
+              informatif. Setiap tulisan disusun dengan bahasa yang jelas, runtut, dan
+              mudah dipahami oleh siswa, guru, maupun orang tua yang mengikuti kabar sekolah.
+              Lewat peran divisi ini, setiap dokumentasi foto dan video memiliki konteks
+              cerita yang utuh sehingga informasi tersampaikan secara tepat.
+            </p>
+            <div class="profil-division-foot">
+              <ul class="profil-division-tags" aria-label="Fokus karya Divisi Artikel">
+                <li>Berita Sekolah</li>
+                <li>Laporan Kegiatan</li>
+                <li>Naskah &amp; Caption</li>
+              </ul>
+              <a href="anggota.html?divisi=artikel" class="profil-division-link">
+                Anggota Artikel
+                <i class="ph ph-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RUANG LINGKUP LIPUTAN & PENUTUP -->
+    <section class="profil-band" aria-labelledby="coverage-title">
+      <div class="container">
+        <div class="section-heading profil-section-heading" data-reveal>
+          <div>
+            <p class="profil-section-kicker">04 // CAKUPAN ARSIP</p>
+            <h2 id="coverage-title">Ruang Lingkup Liputan Kami</h2>
+          </div>
+          <a href="dokumentasi.html" class="link-arrow">
+            Buka etalase dokumentasi
+            <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="profil-coverage-grid">
+          <a href="dokumentasi.html" class="profil-coverage-item">
+            <span class="profil-coverage-num">01</span>
+            <h3>Event Sekolah</h3>
+            <p>Upacara besar, peringatan hari nasional, pentas seni, dan agenda resmi tahunan sekolah.</p>
+          </a>
+
+          <a href="dokumentasi.html" class="profil-coverage-item">
+            <span class="profil-coverage-num">02</span>
+            <h3>Sosialisasi</h3>
+            <p>Kunjungan instansi, seminar pendidikan, penyuluhan, serta kegiatan literasi bagi siswa.</p>
+          </a>
+
+          <a href="dokumentasi.html" class="profil-coverage-item">
+            <span class="profil-coverage-num">03</span>
+            <h3>Organisasi</h3>
+            <p>Pelantikan pengurus, rapat kerja, latihan dasar, dan kolaborasi antar ekstrakurikuler.</p>
+          </a>
+
+          <a href="dokumentasi.html" class="profil-coverage-item">
+            <span class="profil-coverage-num">04</span>
+            <h3>School Life</h3>
+            <p>Potret keseharian belajar, lomba antarkelas, dan kebersamaan warga SMAN 3 Banjar.</p>
+          </a>
+        </div>
+
+        <div class="profil-cta-card">
+          <div class="profil-cta-copy">
+            <p class="profil-cta-kicker">LANJUTKAN EKSPLORASI</p>
+            <h2 class="profil-cta-title">Lihat karya lapangan dan orang-orang di balik redaksi.</h2>
+            <p class="profil-cta-text">
+              Seluruh daftar pembina, pengurus inti, dan anggota aktif kelas X serta XI
+              tersedia lengkap di halaman Anggota.
+            </p>
+          </div>
+          <div class="profil-cta-actions">
+            <a href="anggota.html" class="btn profil-btn-light">
+              Buka Halaman Anggota
+              <i class="ph ph-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="dokumentasi.html" class="btn profil-btn-outline-light">
+              Lihat Dokumentasi
+              <i class="ph ph-images" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <span class="brand-name">JURNALISTIK</span>
+        <p class="footer-tagline">Mengabadikan cerita.<br>Menyampaikan informasi.</p>
+
+        <a
+          href="https://www.instagram.com/jurnalis.smantiga/"
+          class="social-link"
+          aria-label="Instagram JURNALISTIK"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="ph ph-instagram-logo" aria-hidden="true"></i>
+          <span class="social-link-text">
+            <strong>Instagram JURNALISTIK</strong>
+            <span>@jurnalis.smantiga</span>
+          </span>
+        </a>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <p class="footer-heading">Navigasi</p>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="dokumentasi.html">Dokumentasi</a></li>
+          <li><a href="anggota.html">Anggota</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-meta">
+        <p class="footer-heading">Redaksi &amp; Divisi</p>
+        <p class="footer-meta-info">SMAN 3 Banjar &middot; Periode 2026/2027</p>
+        <ul class="footer-division-list">
+          <li><a href="anggota.html?divisi=kreatif">01 Kreatif</a></li>
+          <li><a href="anggota.html?divisi=desain-grafis">02 Desain Grafis</a></li>
+          <li><a href="anggota.html?divisi=editing">03 Editing</a></li>
+          <li><a href="anggota.html?divisi=fotografi">04 Fotografi</a></li>
+          <li><a href="anggota.html?divisi=videografi">05 Videografi</a></li>
+          <li><a href="anggota.html?divisi=artikel">06 Artikel</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Ada bug atau saran? Hubungi <a href="https://docs.google.com/forms/d/e/1FAIpQLSc4iWwsHOIlj9PzADW55S_i3xoptTnTVbQl94Mu4vXYAdnyHA/viewform?usp=publish-editor" class="footer-credit-link" target="_blank" rel="noopener noreferrer">Adnan Sya'ban Mubarok via Google Form</a></p>
+        <p>&copy; <span id="currentYear">2026</span> JURNALISTIK</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
