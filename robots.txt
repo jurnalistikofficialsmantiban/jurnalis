@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jurnalistikofficialsmantiban.github.io/jurnalis/sitemap.xml
