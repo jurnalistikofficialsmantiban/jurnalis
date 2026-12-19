@@ -21,7 +21,7 @@ const dokumentasiData = [
   {
     id: "fast-othree",
     title: "Fast O'three",
-    date: "2626-11-26",
+    date: "2026-11-26",
     category: "event-sekolah",
     thumbnail: "assets/dokumentasi/fast o'three.jpeg",
     description: `🎭 Panggung menjadi ruang bagi kreativitas untuk mengambil bentuk, suara, dan cerita. Pentas Seni FEST O’THREE menghadirkan beragam penampilan yang mengisi rangkaian festival, dengan kehadiran band @kataswara.official sebagai special guest yang turut menjadi bagian dari kemeriahan acara.
