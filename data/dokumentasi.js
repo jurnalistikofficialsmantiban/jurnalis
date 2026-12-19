@@ -4,6 +4,68 @@
  */
 
 const dokumentasiData = [
+  {
+    id: "champions-three-2026-penutupan",
+    title: "Penutupan Champion’s Three 2026",
+    date: "2026-12-18",
+    category: ["event-sekolah", "school-life"],
+    thumbnail: "assets/dokumentasi/penutupan classmet.jpeg",
+    description: `Three days, four competitions, and countless memories to remember! Selama tiga hari, Champion’s Three 2026 telah menghadirkan berbagai keseruan melalui Fun Run, Futsal, E-Sport, dan Bola Beracun. Setiap perlombaan menjadi ruang bagi para peserta untuk menunjukkan kemampuan, semangat, dan kekompakan.
+
+Di balik setiap pertandingan, ada perjuangan, sportivitas, dukungan, serta kebersamaan yang menjadikan setiap momen begitu berarti. Lebih dari sekadar kompetisi, kegiatan ini menjadi kesempatan untuk menciptakan pengalaman dan kenangan bersama.
+
+Terima kasih kepada seluruh peserta, panitia, dan semua pihak yang telah berkontribusi dalam menyukseskan kegiatan ini. Setiap dukungan dan partisipasi menjadi bagian penting dari perjalanan Champion’s Three 2026.`,
+    driveUrl: "https://drive.google.com/drive/folders/1ceimUworAXhZ4EYwAWMQFQc6kPbNtuhB?usp=drive_link"
+  },
+  {
+    id: "champions-three-2026-day-3",
+    title: "Champion’s Three 2026 Day 3",
+    date: "2026-12-17",
+    category: ["event-sekolah", "school-life"],
+    thumbnail: "assets/dokumentasi/classmet day 3.jpeg",
+    description: `Tidak terasa, Class Meeting Champions Three sudah sampai di hari terakhir!
+
+Setelah tiga hari penuh pertandingan dan keseruan, akhirnya seluruh rangkaian kegiatan sampai di penghujungnya. Mulai dari Fun Run, E-Sport, Bola Beracun, hingga Futsal, semuanya memberikan pengalaman dan cerita tersendiri.
+
+Terima kasih untuk semua peserta yang sudah ikut meramaikan acara dan menunjukkan semangat terbaiknya.
+
+Sampai jumpa di keseruan berikutnya!
+
+One Spirit, One Team, One Champion! 🏅`,
+    driveUrl: "https://drive.google.com/drive/folders/1aRG-D7TN71KqDtFjyWtvbtmLnlaz-thd?usp=drive_link"
+  },
+  {
+    id: "champions-three-2026-day-2",
+    title: "Champion’s Three 2026 Day 2",
+    date: "2026-12-16",
+    category: ["event-sekolah", "school-life"],
+    thumbnail: "assets/dokumentasi/classmet day 2.jpeg",
+    description: `Setiap pertandingan membawa tantangan, setiap tim punya peluang kemenangan.
+
+Keseruan hari kedua semakin memanas! Mulai dari sengitnya pertandingan futsal, adu strategi dalam e-sport, hingga riuhnya permainan bola beracun. Semangat dan persaingan terus mengiringi setiap pertandingan.
+
+Perjalanan belum usai, siapa yang akan berhasil melaju ke puncak kemenangan? 🏅🏆
+
+Nantikan keseruan babak final di Champions Three!`,
+    driveUrl: "https://drive.google.com/drive/folders/1QzBeACL2059nLnkqRjLoERI5qtMr2mpI?usp=drive_link"
+  },
+  {
+    id: "champions-three-2026-day-1",
+    title: "Champion’s Three Day 1: One Spirit, One Team, One Champion",
+    date: "2026-12-15",
+    category: ["event-sekolah", "school-life"],
+    thumbnail: "assets/dokumentasi/classmet day 1.jpeg",
+    description: `Champion’s Three: “One Spirit, One Team, One Champion” 🚀✨
+
+Selasa, 15 Desember 2026 – SMAN 3 Banjar
+
+Kegiatan Champion’s Three merupakan program yang bertujuan untuk mengembangkan kebersamaan, sportivitas, dan kerja sama antarpeserta didik. Mengusung tema “One Spirit, One Team, One Champion”, kegiatan MEETFUN menghadirkan empat cabang perlombaan, yaitu Futsal, E-Sport, Fun Run, dan Bola Beracun. Melalui berbagai perlombaan tersebut, peserta didik dapat mengembangkan potensi diri, mempererat interaksi sosial, serta membangun semangat berkompetisi secara sehat.
+
+Rangkaian acara diawali dengan briefing panitia dan pembukaan resmi yang diisi dengan menyanyikan lagu Indonesia Raya, pembacaan ayat suci Al-Qur’an, serta sambutan. Kegiatan kemudian dilanjutkan dengan Fun Run, disusul perlombaan Futsal, E-Sport, dan Bola Beracun. Setelah ISHOMA, seluruh pertandingan kembali dilanjutkan hingga rangkaian kegiatan Champion's Three selesai.
+
+Pada akhirnya, Champion's Three bukan sekadar tentang siapa yang berhasil menjadi juara, melainkan tentang proses, perjuangan, dan kebersamaan yang tercipta di dalamnya. Setiap pertandingan menghadirkan cerita dan setiap tantangan memberikan pengalaman berharga. Sebab, kemenangan sejati bukan hanya tentang siapa yang berdiri di posisi tertinggi, tetapi juga tentang bagaimana setiap orang dapat tumbuh, saling mendukung, dan melangkah bersama.`,
+    driveUrl: "https://drive.google.com/drive/folders/1bnzPLXKRDeHhmhds_-VaWBPQPJeQjDTS?usp=drive_link"
+  },
   /*
   Salin kerangka ini untuk menambahkan dokumentasi baru.
   Isi nilai-nilainya; kategori: "event-sekolah", "sosialisasi",
