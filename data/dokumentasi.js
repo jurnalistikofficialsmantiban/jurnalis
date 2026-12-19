@@ -111,7 +111,7 @@ Kepada seluruh guru di SMA Negeri 3 Banjar dan para guru di seluruh Indonesia, s
     title: "Perjuangan Belum Usai: Pesan Hari Pahlawan untuk Generasi Muda",
     date: "2026-11-10",
     category: "sosialisasi",
-    thumbnail: "",
+    thumbnail: "assets/dokumentasi/hari pahlawan.jpeg",
     description: `Banjar, 10 November 2026 — SMA Negeri 3 Banjar melaksanakan upacara pengibaran bendera dalam rangka memperingati Hari Pahlawan pada Selasa (10/11/2026). Kegiatan yang berlangsung di lapangan upacara sekolah ini diikuti oleh siswa kelas X dan XI, Bapak/Ibu Guru, serta tenaga Tata Usaha. Upacara dimulai pukul 06.30 WIB dengan suasana yang ramai dan penuh partisipasi dari warga sekolah. Pelaksanaan upacara berlangsung dengan tertib melalui sejumlah rangkaian prosesi, pengibaran bendera Merah Putih, pembacaan teks kenegaraan, hingga menyanyikan lagu hari pahlawan. Pelaksanaan upacara ini tidak hanya menjadi bagian dari peringatan Hari Pahlawan, tetapi juga merupakan bentuk penghormatan terhadap jasa dan pengorbanan para pahlawan yang telah memperjuangkan kemerdekaan Indonesia.
 
   Upacara tersebut dipimpin oleh Bapak Iip Syarif H, S.P., M.Pd., selaku pembina upacara. Dalam amanatnya, beliau menyampaikan pesan kepada para siswa dan guru mengenai pentingnya mengenang perjuangan para pahlawan, khususnya dalam peristiwa Pertempuran Surabaya. Beliau menyoroti semangat perjuangan para pahlawan yang tidak mengutamakan kepentingan kelompok, melainkan menempatkan kemerdekaan Indonesia sebagai tujuan utama. Tekad untuk memperjuangkan Indonesia merdeka atau mati menjadi gambaran besarnya pengorbanan yang telah dilakukan demi tanah air.
