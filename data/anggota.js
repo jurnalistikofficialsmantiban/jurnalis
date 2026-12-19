@@ -232,9 +232,9 @@ const anggotaData = [
     divisi: "desain-grafis",
     jabatan: "",
     foto: "assets/anggota kelas 10/Keiko Nairuza Chaerani.jpeg",
-    quote: "Belum ada data",
+    quote: "𝓴𝓮𝓮𝓹 𝓲𝓽 𝓼𝓲𝓶𝓹𝓵𝓮, 𝓴𝓮𝓮𝓹 𝓲𝓽 𝓻𝓮𝓪𝓵, 𝓴𝓮𝓮𝓹 𝓬𝓻𝓮𝓪𝓽𝓲𝓷𝓰.",
     kelas: "X.2",
-    perkenalan: "Belum ada data",
+    perkenalan: "haii, aku keiko dari X2, tim Design. Hal yang paling sering aku lakuin di sini yaa ngedit foto ajaa, cuman seneng aja ngulik-ngulik. salam kenal yaa!",
   },
   {
     id: "anggota-024",
